@@ -1,0 +1,94 @@
+{
+	"info": {
+		"_postman_id": "03c95951-c5e0-47f4-8751-019f0576d9c0",
+		"name": "test",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "19997124",
+		"_collection_link": "https://speeding-firefly-390816.postman.co/workspace/Team-Workspace~90934b45-3306-4fa6-830d-96b7bb1faf84/collection/19997124-03c95951-c5e0-47f4-8751-019f0576d9c0?action=share&source=collection_link&creator=19997124"
+	},
+	"item": [
+		{
+			"name": "access-token",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "grant_type",
+							"value": "password",
+							"type": "text"
+						},
+						{
+							"key": "client_id",
+							"value": "order-api",
+							"type": "text"
+						},
+						{
+							"key": "username",
+							"value": "test-user",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8082/realms/boiar/protocol/openid-connect/token",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8082",
+					"path": [
+						"realms",
+						"boiar",
+						"protocol",
+						"openid-connect",
+						"token"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "hello",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJqczY0dUd6SWNIYUctNU5yMy1Jd0I4RU42amxNdGFHZjE2SVYwZ0t2UHd3In0.eyJleHAiOjE3Njg1ODkwMTEsImlhdCI6MTc2ODU4ODcxMSwianRpIjoib25ydHJvOjU4ZGJmNDkxLTQxNWUtNWQ1Zi0xYTIwLTQ4ZmQ2YmVmOTIwOSIsImlzcyI6Imh0dHA6Ly8xMjcuMC4wLjE6ODA4Mi9yZWFsbXMvYm9pYXIiLCJhdWQiOlsic3ByaW5nLXJlc3QtYXBpIiwiYWNjb3VudCJdLCJzdWIiOiI0MmUyYmUwOS1iMjFkLTRmOGQtOTllNi0wOTIxOTEzZjlkOGQiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJvcmRlci1hcGkiLCJzaWQiOiJlTE9JODZsWXItdTFDOG9nQTFydkJDanEiLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbIioiXSwicmVhbG1fYWNjZXNzIjp7InJvbGVzIjpbImRlZmF1bHQtcm9sZXMtYm9pYXIiLCJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwidXNlciJdfSwicmVzb3VyY2VfYWNjZXNzIjp7InNwcmluZy1yZXN0LWFwaSI6eyJyb2xlcyI6WyJjbGllbnRfdXNlciJdfSwib3JkZXItYXBpIjp7InJvbGVzIjpbInVwZGF0ZV9vcmRlciIsInZpZXdfb3JkZXIiLCJjcmVhdGVfb3JkZXIiLCJkZWxldGVfb3JkZXIiXX0sImFjY291bnQiOnsicm9sZXMiOlsibWFuYWdlLWFjY291bnQiLCJtYW5hZ2UtYWNjb3VudC1saW5rcyIsInZpZXctcHJvZmlsZSJdfX0sInNjb3BlIjoicHJvZmlsZSBlbWFpbCIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwibmFtZSI6InRlc3QgdXNlciIsInByZWZlcnJlZF91c2VybmFtZSI6InRlc3QtdXNlciIsImdpdmVuX25hbWUiOiJ0ZXN0IiwiZmFtaWx5X25hbWUiOiJ1c2VyIiwiZW1haWwiOiJ0ZXN0LXVzZXJAZXhhbXBsZS5jb20ifQ.FLmOjkXVnZYy2rnyY5R0gfnuhpBEdzdK61w_WfeHte61mqij52hsQ6dr2-8mGJTBkrZALU9IW778okpba9UX6U6WfnafJoYfnfKJdQypQWQNwCpLaWVVCoNk51KBDa71w1NlzE9Z6Kqc12MnBzZDfMngNS3wbBcFBEt_oQei2PjhFk5lHI0SKQCwBhSv1Wkl8MEqEO6SVxvqvqlsYa73ZEk4JA7jiqmmmi77Tye-IvaH2_7Xxih8Ebl5vVkHRNVFHBnr2FO8txVr57QB9oF4nD2_b3rhq2qOGAvPXucOD21JdiWbSCcD4n53kQ0IZmxgxGuJfG1aE-z2_ge8slhfLw",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:4000/api/v1/demo/hello",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4000",
+					"path": [
+						"api",
+						"v1",
+						"demo",
+						"hello"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
